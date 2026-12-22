@@ -1,4 +1,4 @@
-<!doctype html><html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10151b"><title>Smart Home Strib Version 7</title><style>
+<!doctype html><html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10151b"><title>Smart Home Strib Version 8</title><style>
 :root{--gold:#e7c77d;--glass:rgba(9,15,22,.72);--line:rgba(255,255,255,.15);--muted:#c0c6ce}*{box-sizing:border-box}body{margin:0;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 75% 15%,#263744 0%,#111a22 48%,#080d13 100%);min-height:100vh}body:before{content:"";position:fixed;inset:0;background:linear-gradient(110deg,rgba(5,10,16,.72),rgba(5,10,16,.25)),linear-gradient(0deg,rgba(4,8,13,.55),transparent 65%);z-index:-1}.shell{max-width:1450px;margin:auto;padding:28px clamp(16px,3vw,48px) 42px}.top{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:26px}.brand{font-size:clamp(25px,3vw,38px);font-weight:750;letter-spacing:1.5px}.sub{color:#d2d5d9;font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-top:5px}.clock{text-align:right;font-size:14px;color:#e3e5e8}.clock strong{display:block;font-size:28px;color:white;font-variant-numeric:tabular-nums}.nav{display:flex;gap:9px;overflow:auto;padding:4px 0 18px;scrollbar-width:none}.nav button{white-space:nowrap;border:1px solid var(--line);background:rgba(12,18,25,.55);color:white;border-radius:14px;padding:12px 16px;font-size:14px;cursor:pointer;backdrop-filter:blur(12px)}.nav button.active,.nav button:hover{background:rgba(231,199,125,.19);border-color:var(--gold);color:#ffe2a1}.panel{background:var(--glass);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,2.4vw,30px);backdrop-filter:blur(18px);box-shadow:0 20px 70px #0005}.panel h1{font-size:clamp(26px,4vw,42px);margin:0 0 8px}.lead{color:#d4d7dc;margin:0 0 24px}.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.tile{min-height:150px;padding:20px;border:1px solid var(--line);border-radius:19px;background:rgba(255,255,255,.075);cursor:pointer;text-align:left;color:white;transition:.18s}.tile:hover{transform:translateY(-2px);border-color:var(--gold);background:rgba(231,199,125,.12)}.emoji{font-size:29px;display:block;margin-bottom:16px}.tile b{font-size:18px;display:block}.tile small{display:block;color:#c3c9d0;margin-top:7px;line-height:1.4}.contentgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.box{padding:20px;border-radius:18px;border:1px solid var(--line);background:rgba(255,255,255,.07)}.box h3{margin:0 0 10px;color:var(--gold)}.box p{color:#e0e3e7;line-height:1.5}.action{display:inline-block;background:var(--gold);color:#17202a;text-decoration:none;font-weight:700;border:0;border-radius:11px;padding:11px 15px;cursor:pointer}.muted{color:#bbc2cb;font-size:13px}.back{background:transparent;color:var(--gold);border:0;font-size:14px;padding:0 0 18px;cursor:pointer}.note{width:100%;min-height:115px;background:#ffffff12;border:1px solid var(--line);border-radius:12px;color:white;padding:13px;font:inherit}.field{background:#ffffff12;border:1px solid var(--line);border-radius:10px;padding:11px;color:white;font:inherit}.row{display:flex;gap:9px;flex-wrap:wrap}.list{padding-left:20px;color:#edf0f3}.mapframe{width:100%;height:min(68vh,760px);min-height:430px;border:0;border-radius:16px;background:#0b1118}.mapwrap{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#0b1118}.maphead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:13px 15px;background:rgba(255,255,255,.06)}.footer{text-align:center;color:#d0d3d8;font-size:12px;margin-top:18px}@media(max-width:850px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.shell{padding:18px 13px 30px}.top{align-items:flex-start}.contentgrid{grid-template-columns:1fr}.tile{min-height:125px;padding:16px}.panel{border-radius:19px}}
  .embedfallback{min-height:360px;background:linear-gradient(135deg,#18242b,#253b42);color:#f5f1e8;border-radius:0 0 16px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px;gap:12px}.embedfallback h2{margin:0;font-size:clamp(20px,3vw,30px)}.embedfallback p{max-width:620px;line-height:1.55;color:#cbd2d4;margin:0 0 8px}
 #fishmap{height:min(68vh,720px);min-height:440px;width:100%;border-radius:0 0 16px 16px;background:#17232b;z-index:1}.fishcontrols{display:flex;gap:8px;flex-wrap:wrap;padding:12px 14px;background:rgba(255,255,255,.055)}.fishcontrols button{border:1px solid var(--line);background:#26313b;color:#fff;padding:9px 13px;border-radius:10px;cursor:pointer}.fishcontrols button.on{background:var(--gold);color:#18212a;font-weight:700}.fishinfo{padding:12px 15px;color:#cbd2d9;font-size:13px;line-height:1.5}.leaflet-container{font-family:inherit}
@@ -69,7 +69,7 @@ body:before{background:linear-gradient(135deg,rgba(5,10,16,.22),rgba(5,10,16,.08
   .homecard { min-height:150px; padding:16px; }
 }
 </style>
-</head><body><div class="shell"><aside class="sidebar"><div class="sidebrand"><div class="brand">SMART HOME <span style="color:var(--gold)">STRIB</span></div><div class="sub">Familie Thor &amp; Tina</div></div><nav class="nav" id="nav"></nav><div class="sidefoot">HJEMMETS KONTROLCENTER</div></aside><section class="workspace"><header class="top"><div><div class="welcome-kicker">VELKOMMEN HJEM</div><div class="sub">Familie Thor &amp; Tina · Hjemmets kontrolcenter</div></div><div class="clock"><strong id="time">--:--</strong><span id="date">Henter dato…</span></div></header><main class="panel" id="main"></main><div class="footer">SMART HOME STRIB · FAMILIE THOR & TINA · VERSION 7</div></section></div>
+</head><body><div class="shell"><aside class="sidebar"><div class="sidebrand"><div class="brand">SMART HOME <span style="color:var(--gold)">STRIB</span></div><div class="sub">Familie Thor &amp; Tina</div></div><nav class="nav" id="nav"></nav><div class="sidefoot">HJEMMETS KONTROLCENTER</div></aside><section class="workspace"><header class="top"><div><div class="welcome-kicker">VELKOMMEN HJEM</div><div class="sub">Familie Thor &amp; Tina · Hjemmets kontrolcenter</div></div><div class="clock"><strong id="time">--:--</strong><span id="date">Henter dato…</span></div></header><main class="panel" id="main"></main><div class="footer">SMART HOME STRIB · FAMILIE THOR & TINA · VERSION 8</div></section></div>
 
 <script>
 const groups=[['Overblik','⌂','Familiens kontrolcenter'],['Vejr','☀️','Vejr og prognose i Strib'],['Fiskevejr','🎣','Vindretning over Lillebælt'],['Strøm','⚡','Elpriser · DK1'],['Kalender','🗓️','Familie Thor & Tina'],['Familie','👨‍👩‍👧‍👦','Madplan, indkøb og noter'],['Spotify','♫','Musik i hjemmet']];let active='Overblik';const $=id=>document.getElementById(id);function tick(){let d=new Date();$('time').textContent=d.toLocaleTimeString('da-DK',{hour:'2-digit',minute:'2-digit'});$('date').textContent=d.toLocaleDateString('da-DK',{weekday:'long',day:'numeric',month:'long'})}tick();setInterval(tick,30000);
@@ -158,7 +158,7 @@ async function loadPrices(force=false){
  if(detail)detail.textContent='Forbindelse til Energinet oprettes…';
  try{
   // Energinet DayAheadPrices: one request/minute/IP. Correct end syntax is StartOfDay+P2D.
-  const url='https://api.energidataservice.dk/dataset/DayAheadPrices?start=StartOfDay&end=StartOfDay%2BP2D&filter=%7B%22PriceArea%22%3A%5B%22DK1%22%5D%7D&sort=TimeDK%20asc&limit=500';
+  const url='https://api.energidataservice.dk/dataset/DayAheadPrices?start=StartOfDay&end=StartOfDay&endOffset=P2D&filter=%7B%22PriceArea%22%3A%5B%22DK1%22%5D%7D&sort=TimeDK%20asc&limit=500';
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
   let response;try{response=await fetch(url,{cache:'no-store',signal:controller.signal})}finally{clearTimeout(timer)}
   if(!response.ok){if(response.status===429)throw Error('Energinet begrænser denne prisforespørgsel. Vent mindst 60 sekunder før næste forsøg.');throw Error('Energinet svarede HTTP '+response.status)}
@@ -173,20 +173,36 @@ async function loadPrices(force=false){
   const msg=e.name==='AbortError'?'Energinet svarede ikke inden for 15 sekunder.':e.message||'Ukendt fejl.';
   if(nowEl)nowEl.textContent='Ikke tilgængelig';if(detail)detail.textContent=msg;
   if(hoursEl)hoursEl.textContent='Prisdata kunne ikke hentes.';
-  if(updated)updated.innerHTML='Datakilde: Energinet · DK1. <a target="_blank" rel="noopener" href="https://api.energidataservice.dk/dataset/DayAheadPrices?start=StartOfDay&amp;end=StartOfDay%2BP2D&amp;filter=%7B%22PriceArea%22%3A%5B%22DK1%22%5D%7D&amp;limit=10">Åbn DK1-data ↗</a>';
+  if(updated)updated.innerHTML='Datakilde: Energinet · DK1. <a target="_blank" rel="noopener" href="https://api.energidataservice.dk/dataset/DayAheadPrices?start=StartOfDay&amp;end=StartOfDay&amp;endOffset=P2D&amp;filter=%7B%22PriceArea%22%3A%5B%22DK1%22%5D%7D&amp;limit=10">Åbn DK1-data ↗</a>';
  }
  function renderPrices(hourly){
-  const now=new Date(),current=hourly.find(x=>now>=x.time&&now<new Date(x.time.getTime()+3600000))||hourly.find(x=>x.time>=now)||hourly[0];
-  const fmt=v=>(v+.03).toLocaleString('da-DK',{minimumFractionDigits:3,maximumFractionDigits:3}),tf=d=>d.toLocaleTimeString('da-DK',{hour:'2-digit',minute:'2-digit'});
-  if(nowEl)nowEl.textContent=fmt(current.spot)+' kr./kWh';
-  if(detail)detail.textContent='Spot '+current.spot.toLocaleString('da-DK',{minimumFractionDigits:3,maximumFractionDigits:3})+' + 0,030 kr. · '+tf(current.time)+'–'+tf(new Date(current.time.getTime()+3600000))+' · gennemsnit af '+current.slots+' kvarterspriser.';
-  const todayKey=now.toLocaleDateString('sv-SE'),today=hourly.filter(x=>x.time.toLocaleDateString('sv-SE')===todayKey),scope=today.length?today:hourly;
-  const cheap=scope.reduce((a,b)=>a.spot<=b.spot?a:b),cost=scope.reduce((a,b)=>a.spot>=b.spot?a:b);
-  if(cheapest)cheapest.textContent=fmt(cheap.spot)+' kr.';if(cheapestTime)cheapestTime.textContent=tf(cheap.time);
-  if(costliest)costliest.textContent=fmt(cost.spot)+' kr.';if(costliestTime)costliestTime.textContent=tf(cost.time);
-  if(hoursEl)hoursEl.innerHTML=hourly.slice(0,48).map(x=>`<div class="price-hour ${x.time.getTime()===current.time.getTime()?'current':''}"><small>${x.time.toLocaleDateString('da-DK',{weekday:'short',day:'2-digit',month:'2-digit'})} · ${tf(x.time)}</small><b>${fmt(x.spot)}</b><small>kr./kWh inkl. 3 øre</small></div>`).join('');
-  if(updated)updated.textContent='Opdateret '+new Date().toLocaleTimeString('da-DK',{hour:'2-digit',minute:'2-digit'})+' · Energinet DayAheadPrices · DK1. Opdateres højst én gang pr. minut.';
- }
+ const nowEl=document.getElementById('priceNow');
+ const detail=document.getElementById('priceNowDetail');
+ const updated=document.getElementById('priceUpdated');
+ const hoursEl=document.getElementById('priceHours');
+ const cheapest=document.getElementById('priceCheapest');
+ const cheapestTime=document.getElementById('priceCheapestTime');
+ const costliest=document.getElementById('priceCostliest');
+ const costliestTime=document.getElementById('priceCostliestTime');
+ if(!Array.isArray(hourly)||!hourly.length)throw new Error('Der kom ingen brugbare timepriser retur.');
+ const now=new Date();
+ const current=hourly.find(x=>now>=x.time&&now<new Date(x.time.getTime()+3600000))||hourly.find(x=>x.time>=now)||hourly[hourly.length-1];
+ const fmt=v=>(v+.03).toLocaleString('da-DK',{minimumFractionDigits:3,maximumFractionDigits:3});
+ const tf=d=>d.toLocaleTimeString('da-DK',{hour:'2-digit',minute:'2-digit'});
+ if(nowEl)nowEl.textContent=fmt(current.spot)+' kr./kWh';
+ if(detail)detail.textContent='Spot '+current.spot.toLocaleString('da-DK',{minimumFractionDigits:3,maximumFractionDigits:3})+' + 0,030 kr. · '+tf(current.time)+'–'+tf(new Date(current.time.getTime()+3600000))+' · gennemsnit af '+current.slots+' kvarterspriser.';
+ const todayKey=now.toLocaleDateString('sv-SE');
+ const today=hourly.filter(x=>x.time.toLocaleDateString('sv-SE')===todayKey);
+ const scope=today.length?today:hourly;
+ const cheap=scope.reduce((a,b)=>a.spot<=b.spot?a:b);
+ const cost=scope.reduce((a,b)=>a.spot>=b.spot?a:b);
+ if(cheapest)cheapest.textContent=fmt(cheap.spot)+' kr.';
+ if(cheapestTime)cheapestTime.textContent=tf(cheap.time);
+ if(costliest)costliest.textContent=fmt(cost.spot)+' kr.';
+ if(costliestTime)costliestTime.textContent=tf(cost.time);
+ if(hoursEl)hoursEl.innerHTML=hourly.slice(0,48).map(x=>`<div class="price-hour ${x.time.getTime()===current.time.getTime()?'current':''}"><small>${x.time.toLocaleDateString('da-DK',{weekday:'short',day:'2-digit',month:'2-digit'})} · ${tf(x.time)}</small><b>${fmt(x.spot)}</b><small>kr./kWh inkl. 3 øre</small></div>`).join('');
+ if(updated)updated.textContent='Opdateret '+new Date().toLocaleTimeString('da-DK',{hour:'2-digit',minute:'2-digit'})+' · Energinet DayAheadPrices · DK1. Opdateres højst én gang pr. minut.';
+}
 }
 function weatherDescription(code){
  const map={0:['Klart','☀️'],1:['Overvejende klart','🌤️'],2:['Delvist skyet','⛅'],3:['Overskyet','☁️'],45:['Tåge','🌫️'],48:['Rimtåge','🌫️'],51:['Let støvregn','🌦️'],53:['Støvregn','🌦️'],55:['Kraftig støvregn','🌧️'],61:['Let regn','🌦️'],63:['Regn','🌧️'],65:['Kraftig regn','🌧️'],71:['Let sne','🌨️'],73:['Sne','❄️'],75:['Kraftig sne','❄️'],80:['Regnbyger','🌦️'],81:['Byger','🌧️'],82:['Kraftige byger','⛈️'],95:['Torden','⛈️'],96:['Torden og hagl','⛈️'],99:['Kraftig torden og hagl','⛈️']};
